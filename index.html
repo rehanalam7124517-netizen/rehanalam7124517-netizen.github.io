@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
+
 <body>
 
 <div id="particles"></div>
@@ -136,6 +137,8 @@
 
 <button class="friend-card" data-name="Amrit">🌟<span>ᴀᴍʀɪᴛ</span><small>ᴛʜᴇ ᴛʀᴜᴇ ᴄᴏᴍᴘᴀɴɪᴏɴ</small></button>
 
+<button class="friend-card" data-name="Rehan">👑<span>ʀᴇʜᴀɴ</span><small>ᴛʜᴇ ʟᴇᴀᴅᴇʀ</small></button>
+
 </div>
 
 </div>
@@ -181,6 +184,10 @@
 📸 ᴍᴇᴍᴏʀʏ ɢᴀʟʟᴇʀʏ
 </button>
 
+<button id="shareBtn">
+📤 ꜱʜᴀʀᴇ ᴛʜɪꜱ ᴍᴇᴍᴏʀʏ
+</button>
+
 <button id="giftBtn">
 🎁 ꜰɪɴᴀʟ ꜱᴜʀᴘʀɪꜱᴇ
 </button>
@@ -207,11 +214,13 @@
 
 <img src="images/group.jpg" class="gallery-img" alt="Memory 1">
 
-<img src="images/group.jpg" class="gallery-img" alt="Memory 2">
+<img src="images/group2.jpg" class="gallery-img" alt="Memory 2">
 
-<img src="images/group.jpg" class="gallery-img" alt="Memory 3">
+<img src="images/group3.jpg" class="gallery-img" alt="Memory 3">
 
-<img src="images/group.jpg" class="gallery-img" alt="Memory 4">
+<img src="images/group4.jpg" class="gallery-img" alt="Memory 4">
+
+<img src="images/group5.jpg" class="gallery-img" alt="Memory 5">
 
 </div>
 
@@ -335,6 +344,12 @@
 <script src="music.js"></script>
 <script src="script.js"></script>
 
-</body>
-</html>
+<div id="lightbox" class="lightbox">
+  <span id="closeLightbox">&times;</span>
 
+  <button id="prevImg">❮</button>
+
+  <img id="galleryImage" src="" alt="Gallery Image">
+
+  <button id="nextImg">❯</button>
+</div>

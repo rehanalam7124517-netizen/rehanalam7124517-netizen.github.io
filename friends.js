@@ -4,126 +4,162 @@ Abdul:{
 name:"ᴀʙᴅᴜʟ",
 role:"💙 ᴛʜᴇ ʟᴏʏᴀʟ ꜰʀɪᴇɴᴅ",
 caption:"💙 ᴀ ᴛʀᴜᴇ ꜰʀɪᴇɴᴅ ᴡʜᴏ ꜱᴛᴏᴏᴅ ʙʏ ᴍᴇ ɪɴ ᴇᴠᴇʀʏ ꜱɪᴛᴜᴀᴛɪᴏɴ.",
-letter:`Happy Friendship Day Abdul!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ᴀʙᴅᴜʟ! 💙
 
-You have always been the most loyal friend in our group. Every memory with you reminds me that true friendship is built on trust, respect and support.
+ʏᴏᴜ ʜᴀᴠᴇ ᴀʟᴡᴀʏꜱ ʙᴇᴇɴ ᴛʜᴇ ᴍᴏꜱᴛ ʟᴏʏᴀʟ ꜰʀɪᴇɴᴅ ɪɴ ᴏᴜʀ ɢʀᴏᴜᴘ. ᴇᴠᴇʀʏ ᴍᴇᴍᴏʀʏ ᴡɪᴛʜ ʏᴏᴜ ʀᴇᴍɪɴᴅꜱ ᴍᴇ ᴛʜᴀᴛ ᴛʀᴜᴇ ꜰʀɪᴇɴᴅꜱʜɪᴘ ɪꜱ ʙᴜɪʟᴛ ᴏɴ ᴛʀᴜꜱᴛ, ʀᴇꜱᴘᴇᴄᴛ ᴀɴᴅ ꜱᴜᴘᴘᴏʀᴛ.
 
-No matter where life takes us, our friendship will always stay strong.
+ɴᴏ ᴍᴀᴛᴛᴇʀ ᴡʜᴇʀᴇ ʟɪꜰᴇ ᴛᴀᴋᴇꜱ ᴜꜱ, ᴏᴜʀ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴡɪʟʟ ᴀʟᴡᴀʏꜱ ꜱᴛᴀʏ ꜱᴛʀᴏɴɢ.
 
-Stay happy, stay successful and keep smiling forever.
+ꜱᴛᴀʏ ʜᴀᴘᴘʏ, ꜱᴛᴀʏ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟ ᴀɴᴅ ᴋᴇᴇᴘ ꜱᴍɪʟɪɴɢ ꜰᴏʀᴇᴠᴇʀ.
 
-💙 THE OG LEGENDAARS`
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Sonu:{
 name:"ꜱᴏɴᴜ",
 role:"😂 ᴛʜᴇ ꜰᴜɴ ᴍᴀꜱᴛᴇʀ",
 caption:"😂 ᴛʜᴇ ᴏɴᴇ ᴡʜᴏ ᴍᴀᴅᴇ ᴇᴠᴇʀʏ ᴅᴀʏ ꜰᴜɴ.",
-letter:`Happy Friendship Day Sonu!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ꜱᴏɴᴜ! 💙
 
-Your jokes, your smile and your funny moments made every school day unforgettable.
+ʏᴏᴜʀ ᴊᴏᴋᴇꜱ, ʏᴏᴜʀ ꜱᴍɪʟᴇ ᴀɴᴅ ʏᴏᴜʀ ꜰᴜɴɴʏ ᴍᴏᴍᴇɴᴛꜱ ᴍᴀᴅᴇ ᴇᴠᴇʀʏ ꜱᴄʜᴏᴏʟ ᴅᴀʏ ᴜɴꜰᴏʀɢᴇᴛᴛᴀʙʟᴇ.
 
-Thank you for filling our memories with laughter.
+ᴛʜᴀɴᴋ ʏᴏᴜ ꜰᴏʀ ꜰɪʟʟɪɴɢ ᴏᴜʀ ᴍᴇᴍᴏʀɪᴇꜱ ᴡɪᴛʜ ʟᴀᴜɢʜᴛᴇʀ.
 
-Stay crazy and keep spreading happiness.
+ꜱᴛᴀʏ ᴄʀᴀᴢʏ ᴀɴᴅ ᴋᴇᴇᴘ ꜱᴘʀᴇᴀᴅɪɴɢ ʜᴀᴘᴘɪɴᴇꜱꜱ.
 
-💙 THE OG LEGENDAARS`
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Aniket:{
 name:"ᴀɴɪᴋᴇᴛ",
 role:"🎯 ᴛʜᴇ ᴘʀᴏʙʟᴇᴍ ꜱᴏʟᴠᴇʀ",
 caption:"🎯 ᴀʟᴡᴀʏꜱ ʀᴇᴀᴅʏ ᴛᴏ ꜰɪɴᴅ ᴀ ꜱᴏʟᴜᴛɪᴏɴ.",
-letter:`Happy Friendship Day Aniket!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ᴀɴɪᴋᴇᴛ! 💙
 
-You always stayed calm and helped everyone whenever they needed you.
+ʏᴏᴜ ᴀʟᴡᴀʏꜱ ꜱᴛᴀʏᴇᴅ ᴄᴀʟᴍ ᴀɴᴅ ʜᴇʟᴘᴇᴅ ᴇᴠᴇʀʏᴏɴᴇ ᴡʜᴇɴᴇᴠᴇʀ ᴛʜᴇʏ ɴᴇᴇᴅᴇᴅ ʏᴏᴜ.
 
-Thank you for being such a dependable friend.
+ᴛʜᴀɴᴋ ʏᴏᴜ ꜰᴏʀ ʙᴇɪɴɢ ꜱᴜᴄʜ ᴀ ᴅᴇᴘᴇɴᴅᴀʙʟᴇ ꜰʀɪᴇɴᴅ.
 
-Wishing you success and happiness forever.
+ᴡɪꜱʜɪɴɢ ʏᴏᴜ ꜱᴜᴄᴄᴇꜱꜱ ᴀɴᴅ ʜᴀᴘᴘɪɴᴇꜱꜱ ꜰᴏʀᴇᴠᴇʀ.
 
-💙 THE OG LEGENDAARS`
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Krishna:{
 name:"ᴋʀɪꜱʜɴᴀ",
 role:"😎 ᴛʜᴇ ᴄᴏᴏʟ ʙᴜᴅᴅʏ",
 caption:"😎 ᴄᴏɴꜰɪᴅᴇɴᴄᴇ ᴀɴᴅ ᴘᴏꜱɪᴛɪᴠᴇ ᴠɪʙᴇꜱ.",
-letter:`Happy Friendship Day Krishna!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ᴋʀɪꜱʜɴᴀ! 💙
 
-Your confidence and positive attitude inspired everyone around you.
+ʏᴏᴜʀ ᴄᴏɴꜰɪᴅᴇɴᴄᴇ ᴀɴᴅ ᴘᴏꜱɪᴛɪᴠᴇ ᴀᴛᴛɪᴛᴜᴅᴇ ɪɴꜱᴘɪʀᴇᴅ ᴇᴠᴇʀʏᴏɴᴇ ᴀʀᴏᴜɴᴅ ʏᴏᴜ.
 
-May your future be full of success and happiness.
+ʏᴏᴜʀ ᴄᴏᴏʟ ᴘᴇʀꜱᴏɴᴀʟɪᴛʏ ᴀɴᴅ ᴋɪɴᴅ ɴᴀᴛᴜʀᴇ ᴍᴀᴅᴇ ᴏᴜʀ ꜱᴄʜᴏᴏʟ ʟɪꜰᴇ ᴍᴏʀᴇ ꜱᴘᴇᴄɪᴀʟ.
 
-💙 THE OG LEGENDAARS`
+ᴍᴀʏ ʏᴏᴜʀ ꜰᴜᴛᴜʀᴇ ʙᴇ ꜰᴜʟʟ ᴏꜰ ꜱᴜᴄᴄᴇꜱꜱ, ʜᴀᴘᴘɪɴᴇꜱꜱ ᴀɴᴅ ᴜɴʟɪᴍɪᴛᴇᴅ ᴊᴏʏ.
+
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Rabsana:{
 name:"ʀᴀʙꜱᴀɴᴀ",
 role:"🎨 ᴛʜᴇ ᴄʀᴇᴀᴛɪᴠᴇ ᴏɴᴇ",
 caption:"🎨 ᴄʀᴇᴀᴛɪᴠɪᴛʏ ᴍᴀᴅᴇ ᴇᴠᴇʀʏᴛʜɪɴɢ ꜱᴘᴇᴄɪᴀʟ.",
-letter:`Happy Friendship Day Rabsana!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ʀᴀʙꜱᴀɴᴀ! 💙
 
-Your creativity and unique ideas always made our group better.
+ʏᴏᴜʀ ᴄʀᴇᴀᴛɪᴠɪᴛʏ ᴀɴᴅ ᴜɴɪQᴜᴇ ɪᴅᴇᴀꜱ ᴀʟᴡᴀʏꜱ ᴍᴀᴅᴇ ᴏᴜʀ ɢʀᴏᴜᴘ ʙᴇᴛᴛᴇʀ.
 
-Keep shining and keep creating amazing things.
+ᴇᴠᴇʀʏ ɪᴅᴇᴀ ʏᴏᴜ ꜱʜᴀʀᴇᴅ ᴀᴅᴅᴇᴅ ꜱᴏᴍᴇᴛʜɪɴɢ ꜱᴘᴇᴄɪᴀʟ ᴛᴏ ᴏᴜʀ ᴍᴇᴍᴏʀɪᴇꜱ.
 
-💙 THE OG LEGENDAARS`
+ᴋᴇᴇᴘ ꜱʜɪɴɪɴɢ, ᴋᴇᴇᴘ ᴄʀᴇᴀᴛɪɴɢ ᴀᴍᴀᴢɪɴɢ ᴛʜɪɴɢꜱ ᴀɴᴅ ɴᴇᴠᴇʀ ꜱᴛᴏᴘ ʙᴇʟɪᴇᴠɪɴɢ ɪɴ ʏᴏᴜʀꜱᴇʟꜰ.
+
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Saniya:{
 name:"ꜱᴀɴɪʏᴀ",
 role:"📚 ᴛʜᴇ ᴛᴏᴘᴘᴇʀ",
 caption:"📚 ᴅᴇᴅɪᴄᴀᴛɪᴏɴ ᴀɴᴅ ʜᴀʀᴅ ᴡᴏʀᴋ.",
-letter:`Happy Friendship Day Saniya!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ꜱᴀɴɪʏᴀ! 💙
 
-Your dedication and hard work inspired everyone.
+ʏᴏᴜʀ ᴅᴇᴅɪᴄᴀᴛɪᴏɴ, ʜᴀʀᴅ ᴡᴏʀᴋ ᴀɴᴅ ᴅᴇᴛᴇʀᴍɪɴᴀᴛɪᴏɴ ɪɴꜱᴘɪʀᴇᴅ ᴇᴠᴇʀʏᴏɴᴇ ᴀʀᴏᴜɴᴅ ʏᴏᴜ.
 
-May you always achieve every goal you dream of.
+ʏᴏᴜʀ ᴘᴏꜱɪᴛɪᴠᴇ ᴀᴛᴛɪᴛᴜᴅᴇ ᴀɴᴅ ᴄᴏɴꜱɪꜱᴛᴇɴᴛ ᴇꜰꜰᴏʀᴛꜱ ᴍᴀᴅᴇ ʏᴏᴜ ᴀ ʀᴏʟᴇ ᴍᴏᴅᴇʟ ꜰᴏʀ ᴜꜱ ᴀʟʟ.
 
-💙 THE OG LEGENDAARS`
+ᴍᴀʏ ʏᴏᴜ ᴀʟᴡᴀʏꜱ ᴀᴄʜɪᴇᴠᴇ ᴇᴠᴇʀʏ ɢᴏᴀʟ ʏᴏᴜ ᴅʀᴇᴀᴍ ᴏꜰ ᴀɴᴅ ᴄᴏɴᴛɪɴᴜᴇ ᴛᴏ ꜱʜɪɴᴇ.
+
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Amrendra:{
 name:"ᴀᴍʀᴇɴᴅʀᴀ",
 role:"💪 ᴛʜᴇ ꜱᴜᴘᴘᴏʀᴛᴇʀ",
 caption:"💪 ᴀʟᴡᴀʏꜱ ᴛʜᴇʀᴇ ᴛᴏ ʜᴇʟᴘ.",
-letter:`Happy Friendship Day Amrendra!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ᴀᴍʀᴇɴᴅʀᴀ! 💙
 
-Thank you for always supporting everyone.
+ᴛʜᴀɴᴋ ʏᴏᴜ ꜰᴏʀ ᴀʟᴡᴀʏꜱ ꜱᴜᴘᴘᴏʀᴛɪɴɢ ᴇᴠᴇʀʏᴏɴᴇ.
 
-Your kindness will always be remembered.
+ʏᴏᴜʀ ᴋɪɴᴅɴᴇꜱꜱ, ᴄᴀʀɪɴɢ ɴᴀᴛᴜʀᴇ ᴀɴᴅ ᴡɪʟʟɪɴɢɴᴇꜱꜱ ᴛᴏ ʜᴇʟᴘ ᴍᴀᴅᴇ ᴏᴜʀ ꜱᴄʜᴏᴏʟ ʟɪꜰᴇ ᴍᴏʀᴇ ꜱᴘᴇᴄɪᴀʟ.
 
-💙 THE OG LEGENDAARS`
+ʏᴏᴜʀ ᴋɪɴᴅɴᴇꜱꜱ ᴡɪʟʟ ᴀʟᴡᴀʏꜱ ʙᴇ ʀᴇᴍᴇᴍʙᴇʀᴇᴅ.
+
+ᴡɪꜱʜɪɴɢ ʏᴏᴜ ᴀ ʟɪꜰᴇ ꜰᴜʟʟ ᴏꜰ ʜᴀᴘᴘɪɴᴇꜱꜱ, ꜱᴜᴄᴄᴇꜱꜱ ᴀɴᴅ ɢᴏᴏᴅ ʜᴇᴀʟᴛʜ.
+
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Depanshu:{
 name:"ᴅᴇᴘᴀɴꜱʜᴜ",
 role:"⚡ ᴛʜᴇ ᴇɴᴇʀɢʏ ʙᴏᴏꜱᴛᴇʀ",
 caption:"⚡ ᴇɴᴇʀɢʏ ᴛʜᴀᴛ ᴍᴀᴅᴇ ᴇᴠᴇʀʏ ᴅᴀʏ ᴇxᴄɪᴛɪɴɢ.",
-letter:`Happy Friendship Day Depanshu!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ᴅᴇᴘᴀɴꜱʜᴜ! 💙
 
-Your energy and enthusiasm always made the class lively.
+ʏᴏᴜʀ ᴇɴᴇʀɢʏ, ᴇɴᴛʜᴜꜱɪᴀꜱᴍ ᴀɴᴅ ᴘᴏꜱɪᴛɪᴠᴇ ᴀᴛᴛɪᴛᴜᴅᴇ ᴀʟᴡᴀʏꜱ ᴍᴀᴅᴇ ᴏᴜʀ ᴄʟᴀꜱꜱ ᴍᴏʀᴇ ʟɪᴠᴇʟʏ.
 
-Keep smiling and keep spreading positivity.
+ʏᴏᴜʀ ꜱᴍɪʟᴇ ᴀɴᴅ ᴇɴᴇʀɢʏ ʙʀᴏᴜɢʜᴛ ʜᴀᴘᴘɪɴᴇꜱꜱ ᴛᴏ ᴇᴠᴇʀʏᴏɴᴇ ᴀʀᴏᴜɴᴅ ʏᴏᴜ.
 
-💙 THE OG LEGENDAARS`
+ᴋᴇᴇᴘ ꜱᴍɪʟɪɴɢ, ᴋᴇᴇᴘ ꜱᴘʀᴇᴀᴅɪɴɢ ᴘᴏꜱɪᴛɪᴠɪᴛʏ ᴀɴᴅ ɴᴇᴠᴇʀ ʟᴏꜱᴇ ʏᴏᴜʀ ꜱᴘɪʀɪᴛ.
+
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
 },
 
 Amrit:{
 name:"ᴀᴍʀɪᴛ",
 role:"🌟 ᴛʜᴇ ᴛʀᴜᴇ ᴄᴏᴍᴘᴀɴɪᴏɴ",
 caption:"🌟 ᴀ ꜰʀɪᴇɴᴅ ᴡʜᴏ ᴍᴀᴅᴇ ᴇᴠᴇʀʏ ᴍᴏᴍᴇɴᴛ ᴍᴇᴀɴɪɴɢꜰᴜʟ.",
-letter:`Happy Friendship Day Amrit!
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ᴀᴍʀɪᴛ! 💙
 
-Every moment spent together became a beautiful memory.
+ᴇᴠᴇʀʏ ᴍᴏᴍᴇɴᴛ ꜱᴘᴇɴᴛ ᴛᴏɢᴇᴛʜᴇʀ ʙᴇᴄᴀᴍᴇ ᴀ ʙᴇᴀᴜᴛɪꜰᴜʟ ᴍᴇᴍᴏʀʏ.
 
-Thank you for being such an amazing friend.
+ᴛʜᴀɴᴋ ʏᴏᴜ ꜰᴏʀ ʙᴇɪɴɢ ꜱᴜᴄʜ ᴀɴ ᴀᴍᴀᴢɪɴɢ ꜰʀɪᴇɴᴅ.
 
-May our friendship stay forever.
+ᴍᴀʏ ᴏᴜʀ ꜰʀɪᴇɴᴅꜱʜɪᴘ ꜱᴛᴀʏ ꜰᴏʀᴇᴠᴇʀ ᴀɴᴅ ᴏᴜʀ ᴍᴇᴍᴏʀɪᴇꜱ ɴᴇᴠᴇʀ ꜰᴀᴅᴇ.
 
-💙 THE OG LEGENDAARS`
+ᴡɪꜱʜɪɴɢ ʏᴏᴜ ꜱᴜᴄᴄᴇꜱꜱ, ʜᴀᴘᴘɪɴᴇꜱꜱ ᴀɴᴅ ᴇɴᴅʟᴇꜱꜱ ᴊᴏʏ.
+
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ`
+},
+
+Rehan:{
+name:"ʀᴇʜᴀɴ",
+role:"👑 ᴛʜᴇ ʟᴇᴀᴅᴇʀ",
+caption:"👑 ᴛʜᴇ ʜᴇᴀʀᴛ ᴏꜰ ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ. ᴀ ᴛʀᴜᴇ ꜰʀɪᴇɴᴅ ᴡʜᴏ ᴋᴇᴇᴘꜱ ᴇᴠᴇʀʏᴏɴᴇ ᴛᴏɢᴇᴛʜᴇʀ.",
+letter:`💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ʀᴇʜᴀɴ! 💙
+
+ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ᴊᴜꜱᴛ ᴀ ꜰʀɪᴇɴᴅ, ʏᴏᴜ ᴀʀᴇ ᴛʜᴇ ʜᴇᴀʀᴛ ᴏꜰ ᴏᴜʀ ɢʀᴏᴜᴘ.
+
+ʏᴏᴜʀ ꜱᴜᴘᴘᴏʀᴛ, ʟᴇᴀᴅᴇʀꜱʜɪᴘ ᴀɴᴅ ᴋɪɴᴅɴᴇꜱꜱ ʜᴀᴠᴇ ᴍᴀᴅᴇ ᴇᴠᴇʀʏ ꜱᴄʜᴏᴏʟ ᴍᴇᴍᴏʀʏ ᴜɴꜰᴏʀɢᴇᴛᴛᴀʙʟᴇ.
+
+ꜰʀᴏᴍ ᴄʟᴀꜱꜱʀᴏᴏᴍ ꜰᴜɴ ᴛᴏ ᴜɴꜰᴏʀɢᴇᴛᴛᴀʙʟᴇ ᴍᴏᴍᴇɴᴛꜱ, ʏᴏᴜʀ ᴘʀᴇꜱᴇɴᴄᴇ ᴀʟᴡᴀʏꜱ ᴍᴀᴅᴇ ᴇᴠᴇʀʏᴛʜɪɴɢ ʙᴇᴛᴛᴇʀ.
+
+ᴍᴀʏ ʏᴏᴜ ᴀʟᴡᴀʏꜱ ᴀᴄʜɪᴇᴠᴇ ꜱᴜᴄᴄᴇꜱꜱ, ʜᴀᴘᴘɪɴᴇꜱꜱ ᴀɴᴅ ᴀʟʟ ʏᴏᴜʀ ᴅʀᴇᴀᴍꜱ.
+
+ᴛʜᴀɴᴋ ʏᴏᴜ ꜰᴏʀ ʙᴇɪɴɢ ᴀɴ ᴀᴍᴀᴢɪɴɢ ꜰʀɪᴇɴᴅ.
+
+💙 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ
+
+🏫 ᴍᴏᴛʜᴇʀ ᴛᴇʀᴇꜱᴀ ᴘᴜʙʟɪᴄ ꜱᴄʜᴏᴏʟ
+
+🎓 ʙᴀᴛᴄʜ 2025–2026`
 }
 
 };
-

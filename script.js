@@ -35,6 +35,12 @@ const friendLetter=document.getElementById("friendLetter");
 
 const bgMusic=document.getElementById("bgMusic");
 const musicToggle=document.getElementById("musicToggle");
+const shareBtn=document.getElementById("shareBtn");
+
+const galleryImage=document.getElementById("galleryImage");
+const prevImg=document.getElementById("prevImg");
+const nextImg=document.getElementById("nextImg");
+const closeLightbox=document.getElementById("closeLightbox");
 
 /* ===========================
    SHOW PAGE
@@ -113,6 +119,8 @@ friendLetter.innerText=data.letter;
 
 showPage(friendPage);
 
+startConfetti();
+
 });
 
 });
@@ -169,6 +177,31 @@ location.reload();
 
 };
 
+shareBtn.onclick=()=>{
+
+if(navigator.share){
+
+navigator.share({
+
+title:"💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ",
+
+text:"💙 ᴄʜᴇᴄᴋ ᴏᴜᴛ ᴏᴜʀ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ ᴍᴇᴍᴏʀɪᴇꜱ!",
+
+url:window.location.href
+
+});
+
+}else{
+
+navigator.clipboard.writeText(window.location.href);
+
+alert("🔗 ʟɪɴᴋ ᴄᴏᴘɪᴇᴅ!");
+
+}
+
+};
+
+
 /* ===========================
    MUSIC
 =========================== */
@@ -201,7 +234,9 @@ musicPlaying=true;
    AUTO PLAY
 =========================== */
 
-document.body.addEventListener("click",()=>{
+startBtn.onclick=()=>{
+
+showPage(memory);
 
 if(!musicPlaying){
 
@@ -209,9 +244,11 @@ bgMusic.play();
 
 musicPlaying=true;
 
+musicToggle.innerHTML='<i class="fa-solid fa-volume-high"></i>';
+
 }
 
-},{once:true});
+};
 
 /* ===========================
    MEMORY QUIZ
@@ -221,10 +258,10 @@ const quizData=[
 {
 question:"🏫 ᴏᴜʀ ꜱᴄʜᴏᴏʟ ɴᴀᴍᴇ?",
 options:[
-"Mother Teresa Public School",
-"St. Xavier School",
-"DAV Public School",
-"KVS"
+"ᴍᴏᴛʜᴇʀ ᴛᴇʀᴇꜱᴀ ᴘᴜʙʟɪᴄ ꜱᴄʜᴏᴏʟ",
+"ꜱᴛ. xᴀᴠɪᴇʀ ꜱᴄʜᴏᴏʟ",
+"ᴅᴀᴠ ᴘᴜʙʟɪᴄ ꜱᴄʜᴏᴏʟ",
+"ᴋᴠꜱ"
 ],
 answer:0
 },
@@ -241,30 +278,30 @@ answer:1
 {
 question:"👑 ᴏᴜʀ ɢʀᴏᴜᴘ ɴᴀᴍᴇ?",
 options:[
-"The Legends",
-"The OG LEGENDAARS",
-"The Kings",
-"Best Friends"
+"ᴛʜᴇ ʟᴇɢᴇɴᴅꜱ",
+"ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ",
+"ᴛʜᴇ ᴋɪɴɢꜱ",
+"ʙᴇꜱᴛ ꜰʀɪᴇɴᴅꜱ"
 ],
 answer:1
 },
 {
 question:"📸 ᴡʜɪᴄʜ ᴘʜᴏᴛᴏ ɪꜱ ᴜꜱᴇᴅ?",
 options:[
-"Group Photo",
-"Selfie",
-"Passport Photo",
-"Random Image"
+"ɢʀᴏᴜᴘ ᴘʜᴏᴛᴏ",
+"ꜱᴇʟꜰɪᴇ",
+"ᴘᴀꜱꜱᴘᴏʀᴛ ᴘʜᴏᴛᴏ",
+"ʀᴀɴᴅᴏᴍ ɪᴍᴀɢᴇ"
 ],
 answer:0
 },
 {
 question:"💙 ᴛʜɪꜱ ᴡᴇʙꜱɪᴛᴇ ɪꜱ ᴍᴀᴅᴇ ꜰᴏʀ?",
 options:[
-"Teachers",
-"Parents",
-"Friends",
-"Guests"
+"ᴛᴇᴀᴄʜᴇʀꜱ",
+"ᴘᴀʀᴇɴᴛꜱ",
+"ꜰʀɪᴇɴᴅꜱ",
+"ɢᴜᴇꜱᴛꜱ"
 ],
 answer:2
 }
@@ -275,8 +312,33 @@ let score=0;
 
 const quizContainer=document.getElementById("quizContainer");
 const quizScore=document.getElementById("quizScore");
+const nextQuestion=document.getElementById("nextQuestion");
+const prevQuestion=document.getElementById("prevQuestion");
 
 function loadQuestion(){
+nextQuestion.onclick=()=>{
+
+if(currentQuestion<quizData.length-1){
+
+currentQuestion++;
+
+loadQuestion();
+
+}
+
+};
+
+prevQuestion.onclick=()=>{
+
+if(currentQuestion>0){
+
+currentQuestion--;
+
+loadQuestion();
+
+}
+
+};
 
 const q=quizData[currentQuestion];
 
@@ -314,11 +376,11 @@ loadQuestion();
 }else{
 
 quizContainer.innerHTML=`
-<h2>🎉 Qᴜɪᴢ Cᴏᴍᴘʟᴇᴛᴇ!</h2>
+<h2>🎉 Qᴜɪᴢ ᴄᴏᴍᴘʟᴇᴛᴇ!</h2>
 `;
 
 quizScore.innerHTML=`
-💙 Yᴏᴜʀ Sᴄᴏʀᴇ : <b>${score} / ${quizData.length}</b>
+💙 ʏᴏᴜʀ ꜱᴄᴏʀᴇ : <b>${score} / ${quizData.length}</b>
 `;
 
 }
@@ -529,8 +591,72 @@ img.classList.toggle("zoom");
    END
 =========================== */
 
-console.log("💙 Happy Friendship Day");
-console.log("👑 THE OG LEGENDAARS");
-console.log("🚀 Website Loaded Successfully");
+console.log("💙 ʜᴀᴘᴘʏ ꜰʀɪᴇɴᴅꜱʜɪᴘ ᴅᴀʏ");
+console.log("👑 ᴛʜᴇ ᴏɢ ʟᴇɢᴇɴᴅᴀᴀʀꜱ");
+console.log("🚀 ᴡᴇʙꜱɪᴛᴇ ʟᴏᴀᴅᴇᴅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ");
 
+/* ===== LIGHTBOX ===== */
 
+const lightbox=document.getElementById("lightbox");
+
+const galleryPhotos=[
+"images/group.jpg",
+"images/group2.jpg",
+"images/group3.jpg",
+"images/group4.jpg",
+"images/group5.jpg"
+];
+
+let currentPhoto=0;
+
+const galleryImages=document.querySelectorAll(".gallery-img");
+
+console.log(galleryImages.length);
+
+galleryImages.forEach((img,index)=>{
+
+img.onclick=function(){
+
+currentPhoto=index;
+
+galleryImage.src=galleryPhotos[currentPhoto];
+
+lightbox.style.display="flex";
+
+};
+
+});
+
+nextImg.onclick=()=>{
+
+currentPhoto=(currentPhoto+1)%galleryPhotos.length;
+
+galleryImage.src=galleryPhotos[currentPhoto];
+
+};
+
+prevImg.onclick=()=>{
+
+currentPhoto=(currentPhoto-1+galleryPhotos.length)%galleryPhotos.length;
+
+galleryImage.src=galleryPhotos[currentPhoto];
+
+};
+
+closeLightbox.onclick=()=>{
+
+lightbox.style.display="none";
+
+};
+
+lightbox.onclick=(e)=>{
+
+if(e.target===lightbox){
+
+lightbox.style.display="none";
+
+}
+
+};
+
+console.log("Gallery Images:", document.querySelectorAll(".gallery-img").length);
